@@ -1,13 +1,13 @@
 # Overview
 
-This project is a C++ implementation of classic UNIX utilities, designed to adhere strictly to the POSIX standard. Each utility aims to behave as closely as possible to its traditional counterpart, ensuring compatibility, predictability, and portability across UNIX-like systems.  
+This project is a C++ implementation of classic UNIX utilities, designed to adhere strictly to the POSIX standard. Each utility aims to behave as closely as possible to its traditional counterpart, ensuring compatibility, predictability, and portability across UNIX-like systems.
 
 ![C++](https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)![CMake](https://img.shields.io/badge/CMake-8BC34A?style=for-the-badge&logo=cmake&logoColor=white)![POSIX](https://img.shields.io/badge/POSIX-compliant-lightgrey?style=for-the-badge)![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)![Version](https://img.shields.io/badge/version-0.1-blue?style=for-the-badge)
 
 > [!NOTE]
-> The full list of POSIX utilities can be found [here](https://pubs.opengroup.org/onlinepubs/9799919799/idx/utilities.html)
+> [The full list of POSIX utilities can be found here](https://pubs.opengroup.org/onlinepubs/9799919799/idx/utilities.html)
 
-# Features
+## Features
 
 - Implementations of core utilities such as cat, cp, mv, rm, ls, and more.
 
@@ -17,7 +17,7 @@ This project is a C++ implementation of classic UNIX utilities, designed to adhe
 
 - Easy to build and extend.
 
-# Build Instructions
+## Build Instructions
 
 > [!IMPORTANT]
 > Requirements: CMake 3.13+ and a C++20 compiler whose standard library provides `<format>` and the time zone support that `date` needs: GCC 13+, or Clang using the libstdc++ of GCC 13+.
