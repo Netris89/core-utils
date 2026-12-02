@@ -17,6 +17,25 @@ This project is a C++ implementation of classic UNIX utilities, designed to adhe
 
 - Easy to build and extend.
 
+## Implementation Status
+
+```mermaid
+---
+config:
+  pie:
+    textPosition: 0.6
+    donutHole: 0.2
+    highlightSlice: hover
+  themeVariables:
+    pieOuterStrokeWidth: "1px"
+---
+pie showData
+    "Implemented" : 9
+    "In Progress" : 1
+    "Not Implemented" : 144
+
+```
+
 ## Build Instructions
 
 > [!IMPORTANT]
