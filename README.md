@@ -28,6 +28,9 @@ config:
     highlightSlice: hover
   themeVariables:
     pieOuterStrokeWidth: "1px"
+    'pie1': '#2E9D50'
+    'pie2': '#E5A000'
+    'pie3': '#D9534F'
 ---
 pie showData
     "Implemented" : 9
