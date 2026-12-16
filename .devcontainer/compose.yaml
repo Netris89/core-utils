@@ -5,7 +5,7 @@ services:
 
     build:
       context: .
-      dockerfile: .devcontainer/Dockerfile
+      dockerfile: Dockerfile
       args:
         USER_UID: ${USER_UID}
         USER_GID: ${USER_GID}
