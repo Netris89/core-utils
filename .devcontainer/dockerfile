@@ -1,0 +1,40 @@
+
+FROM ubuntu:24.04
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    clang \
+    clangd \
+    lldb \
+    clang-tidy \
+    clang-format \
+    cppcheck \
+    cmake \
+    ninja-build \
+    build-essential \
+    git \
+    curl \
+    ca-certificates \
+    pkg-config \
+    python3 \
+    strace \
+    file \
+    manpages \
+    manpages-dev \
+    manpages-posix-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+ARG USERNAME=vscode
+ARG USER_UID=1000
+ARG USER_GID=1000
+
+RUN groupadd --gid ${USER_GID} ${USERNAME} \
+    && useradd --uid ${USER_UID} --gid ${USER_GID} \
+        --create-home --shell /bin/bash ${USERNAME}
+
+USER ${USERNAME}
+
+WORKDIR /workspace
+
+CMD ["sleep", "infinity"]
