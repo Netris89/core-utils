@@ -1,0 +1,29 @@
+
+services:
+  development:
+    container_name: core-utils-dev
+
+    build:
+      context: .
+      dockerfile: .devcontainer/Dockerfile
+      args:
+        USER_UID: ${USER_UID:}
+        USER_GID: ${USER_GID:}
+
+    working_dir: /workspace
+
+    volumes:
+      - ${CORE_UTILS_PATH}:/workspace
+
+    restart: unless-stopped
+    init: true
+    stdin_open: true
+    tty: true
+
+    cap_add:
+      - SYS_PTRACE
+
+    security_opt:
+      - seccomp:unconfined
+
+    command: sleep infinity
