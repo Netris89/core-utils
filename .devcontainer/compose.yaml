@@ -7,8 +7,8 @@ services:
       context: .
       dockerfile: .devcontainer/Dockerfile
       args:
-        USER_UID: ${USER_UID:}
-        USER_GID: ${USER_GID:}
+        USER_UID: ${USER_UID}
+        USER_GID: ${USER_GID}
 
     working_dir: /workspace
 
